@@ -11,11 +11,11 @@
   <meta name="author" content="Rahul Kumbhar">
   <meta name="theme-color" content="#001B48">
   <meta name="color-scheme" content="light">
-  <title>Rahul Kumbhar | Project Management</title>
+  <title>Rahul Kumbhar | Technical Project Manager</title>
 
   <!-- Open Graph -->
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="Rahul Kumbhar — Project Management">
+  <meta property="og:title" content="Rahul Kumbhar — Technical Project Manager">
   <meta property="og:description"
     content="Rahul Kumbhar | Technical Project Manager with 6+ years delivering technology programs across consumer electronics, security platforms and broadcast media — device firmware, AI-driven applications, enterprise integrations and release readiness.">
   <meta property="og:image" content="assets/rahul-portrait-v3.png">
@@ -2245,6 +2245,11 @@
         letter-spacing: -.035em;
       }
 
+      /* Shorter dash so "I work on" + the longest rotator phrase share one line from 375px up. */
+      .hero-role .rule {
+        width: 24px;
+      }
+
       .hero-actions .button {
         width: 100%;
       }
@@ -2415,7 +2420,7 @@
       <span class="brand-mark">RK</span>
       <span class="brand-text">
         <span class="brand-name">Rahul Kumbhar</span>
-        <span class="brand-role">PROJECT MANAGEMENT · DELIVERY</span>
+        <span class="brand-role">TECHNICAL PROJECT MANAGER</span>
       </span>
     </a>
 
@@ -2450,7 +2455,7 @@
 
       <div class="hero-inner">
         <div class="hero-content">
-          <p class="badge"><span class="dot" aria-hidden="true"></span> Open to project management
+          <p class="badge"><span class="dot" aria-hidden="true"></span> Open to Technical Project Manager
             roles</p>
 
           <h1 class="hero-title">
@@ -2458,25 +2463,26 @@
             <span class="line"><span class="tint">Kumbhar</span></span>
           </h1>
 
-          <p class="hero-role">
+          <!-- div, not p/span: browsers move a <ul> out of a <p>, which left #rotator empty -->
+          <div class="hero-role">
             <span class="rule" aria-hidden="true"></span>
             <span>I work on</span>
-            <span class="rotator" id="rotator" aria-live="off">
+            <div class="rotator" id="rotator" aria-live="off">
               <ul>
                 <li class="on">Scope Definition</li>
                 <li>Project Delivery</li>
                 <li>Stakeholder Alignment</li>
                 <li>Launch Readiness</li>
               </ul>
-            </span>
+            </div>
+          </div>
+
+          <p class="hero-copy">
+            Technical Project Manager with 6+ years of experience delivering technology programs across consumer electronics, security platforms, and broadcast media — spanning device firmware, AI-driven applications, enterprise integrations, and release readiness.
           </p>
 
           <p class="hero-copy">
-            Technical Project Manager with 6+ years of experience delivering technology programs across consumer electronics, security platforms and broadcast media — spanning device firmware, AI-driven applications, enterprise integrations and release readiness.
-          </p>
-
-          <p class="hero-copy">
-            I coordinate <strong>engineering, product, customer and international R&amp;D teams</strong>, translating customer requirements into buildable scope and driving delivery through to acceptance.
+            I coordinate cross-functional teams across <strong>engineering, product, customer, and international R&amp;D stakeholders</strong>, translating customer requirements into buildable scope and driving delivery through to acceptance.
           </p>
 
           <div class="hero-actions">
@@ -2538,7 +2544,7 @@
           <span>Agile &amp; Scrum</span><b></b>
           <span>API Integrations</span><b></b>
           <span>Release Readiness</span><b></b>
-          <span>UX/UI Direction</span><b></b>
+          <span>OTA &amp; Firmware</span><b></b>
           <span>AOSP &amp; Devices</span><b></b>
         </div>
         <div class="marquee-group">
@@ -2548,7 +2554,7 @@
           <span>Agile &amp; Scrum</span><b></b>
           <span>API Integrations</span><b></b>
           <span>Release Readiness</span><b></b>
-          <span>UX/UI Direction</span><b></b>
+          <span>OTA &amp; Firmware</span><b></b>
           <span>AOSP &amp; Devices</span><b></b>
         </div>
       </div>
@@ -2565,7 +2571,7 @@
             <div class="quick-facts">
               <div class="fact">
                 <span class="fact-key">Role</span>
-                <span class="fact-val">Application Engineer (FAE), Skyworth Digital</span>
+                <span class="fact-val">Application Engineer (FAE) — Technical Project Coordination, Skyworth Digital</span>
               </div>
               <div class="fact">
                 <span class="fact-key">Based in</span>
@@ -2609,18 +2615,18 @@
                 <span class="tl-date">May 2026 — Present</span>
                 <span class="tl-now">Current</span>
               </div>
-              <h3 class="tl-role">Application Engineer (FAE)</h3>
+              <h3 class="tl-role">Application Engineer (FAE) — Technical Project Coordination</h3>
               <p class="tl-org">Shenzhen Skyworth Digital Ltd <span class="sep" aria-hidden="true"></span> <span
                   class="place">Mumbai, Maharashtra</span></p>
               <p class="tl-summary">Coordinating customer requirements, internal tooling and device rollouts across international teams.</p>
               <ul class="tl-list">
-                <li>Delivered internal tooling that removed manual QA effort — scoped and shipped a 3GPP log decoder for crash analysis and the Skyworth Label Generator/Validator (released v1.2.0 with multilingual support), converting recurring manual checks into automated workflows.</li>
-                <li>Aligned customer requirements with technical solutions across Jio AI Glasses, DingTalk A1, and FITURE Fitness &amp; Dance — translated customer asks into scope for R&amp;D and the China team, tracked evolving requirements through research, and presented demonstrations to senior Jio stakeholders.</li>
-                <li>Planned and ran a firmware upgrade on 20 AV5 sample devices to Jio SW v25.1.9: got the OTA process and firmware image cleared with the customer and test team, scheduled the rollout, and confirmed Audio ID on every unit.</li>
-                <li>Coordinated cross-functional delivery for the AI Smart Hub and STB programs — aligned the customer, China R&amp;D, and internal teams on requirements, build packages, and demo readiness from onboarding through device handover.</li>
-                <li>Managed issue escalation and resolution across teams — drove the AI Smart Hub startup failure to resolution, traced the Dolby library overwrite on Jio SW v25.1.9 with the testing team, and escalated confirmed findings to the customer through the SDT team.</li>
-                <li>Planned and executed stakeholder demos for the FITURE application — ran readiness validation on two STBs, coordinated setup with the Jio team, and converted demo feedback into tracked follow-up actions.</li>
-                <li>Tracked hardware validation and reporting across AI Glasses and new device lines — coordinated EIS, audio/Bluetooth, and HDMI CEC validation, and delivered a Projector Hardware Technologies &amp; Performance Impact Analysis to leadership.</li>
+                <li>Delivered internal tooling that removed manual QA effort by scoping and shipping a 3GPP log decoder for crash analysis and the Skyworth Label Generator/Validator (v1.2.0 with multilingual support), converting recurring manual checks into automated workflows.</li>
+                <li>Aligned customer requirements with technical solutions across Jio AI Glasses, DingTalk A1, and FITURE Fitness &amp; Dance by translating customer asks into scope for R&amp;D and the China team, tracking evolving requirements, and presenting demonstrations to senior Jio stakeholders.</li>
+                <li>Planned and executed a firmware upgrade of 20 AV5 sample devices to Jio SW v25.1.9, securing customer and test team approval for the OTA process and firmware image, scheduling the rollout, and confirming Audio ID on every unit.</li>
+                <li>Coordinated cross-functional delivery for the AI Smart Hub and STB programs, aligning the customer, China R&amp;D, and internal teams on requirements, build packages, and demo readiness from onboarding through device handover.</li>
+                <li>Managed issue escalation and resolution across teams, driving the AI Smart Hub startup failure to resolution, tracing the Dolby library overwrite on Jio SW v25.1.9 with the testing team, and escalating confirmed findings to the customer through the SDT team.</li>
+                <li>Planned and executed stakeholder demos for the FITURE application, running readiness validation on two STBs, coordinating setup with the Jio team, and converting demo feedback into tracked follow-up actions.</li>
+                <li>Tracked hardware validation and reporting across AI Glasses and new device lines, coordinating EIS, audio/Bluetooth, and HDMI CEC validation, and delivered a Projector Hardware Technologies &amp; Performance Impact Analysis to leadership.</li>
               </ul>
             </div>
           </article>
@@ -2635,10 +2641,10 @@
                   class="place">Bangalore, Karnataka</span></p>
               <p class="tl-summary">Coordinating production issue resolution, hotfix delivery and release readiness.</p>
               <ul class="tl-list">
-                <li>Coordinated cross-functional resolution of live production issues — aligned engineering, product, and business stakeholders to troubleshoot defects, optimize workflows, and drive hotfix releases to closure within agreed SLAs.</li>
-                <li>Guided feature design and integration decisions with engineering — reviewed scalable design, API integration patterns, and automation practices, improving first-pass success rates and reducing rework.</li>
-                <li>Established release readiness through CI/CD-based validation — designed and executed validation coverage, eliminated redundant sanity checks, and prioritized high-impact platform workflows to give stakeholders a clear go/no-go signal.</li>
-                <li>Shortened release cycles through risk-based validation — prioritized test coverage by risk, implemented scenario selection and targeted automation, and reduced validation time while holding quality standards.</li>
+                <li>Coordinated cross-functional resolution of live production issues, aligning engineering, product, and business stakeholders to troubleshoot defects, optimize workflows, and drive hotfix releases to closure within agreed SLAs.</li>
+                <li>Guided feature design and integration decisions with engineering by reviewing scalable design, API integration patterns, and automation practices, improving first-pass success rates and reducing rework.</li>
+                <li>Established release readiness through CI/CD-based validation by designing and executing validation coverage, eliminating redundant sanity checks, and prioritizing high-impact platform workflows to give stakeholders a clear go/no-go signal.</li>
+                <li>Shortened release cycles through risk-based validation by prioritizing test coverage by risk and implementing scenario selection and targeted automation, reducing validation time while holding quality standards.</li>
               </ul>
             </div>
           </article>
@@ -2653,11 +2659,11 @@
                   class="place">Bangalore, Karnataka</span></p>
               <p class="tl-summary">Delivering client integration requirements through development, validation and acceptance.</p>
               <ul class="tl-list">
-                <li>Delivered 25+ API and security tool integrations on an Agile cadence — built against client requirements, including the Microsoft API v1-to-v2 migration via GraphMail API, and tracked delivery through to client acceptance.</li>
-                <li>Developed and deployed the WIZ partner integration and a Google SecOps Marketplace sample integration — shipped a reusable reference implementation that shortened partner onboarding.</li>
-                <li>Designed and implemented SOAR playbooks automating the full incident-response workflow — alert ingestion, investigation, enrichment, containment, and remediation — reducing manual analyst effort across the response cycle.</li>
-                <li>Translated client-specific security requirements into custom Python parsers and data models — worked directly with stakeholders to clarify requirements, then developed and validated each deliverable to spec.</li>
-                <li>Built validation frameworks that made playbook releases repeatable — established deterministic execution and improved accuracy, reducing false positives and cutting release rework.</li>
+                <li>Delivered 25+ API and security tool integrations on an Agile cadence against client requirements, including the Microsoft API v1-to-v2 migration via GraphMail API, and tracked delivery through to client acceptance.</li>
+                <li>Developed and deployed the WIZ partner integration and a Google SecOps Marketplace sample integration, shipping a reusable reference implementation that shortened partner onboarding.</li>
+                <li>Designed and implemented SOAR playbooks automating the full incident-response workflow (alert ingestion, investigation, enrichment, containment, and remediation), reducing manual analyst effort across the response cycle.</li>
+                <li>Translated client-specific security requirements into custom Python parsers and data models, working directly with stakeholders to clarify requirements and developing and validating each deliverable to spec.</li>
+                <li>Built validation frameworks that made playbook releases repeatable, establishing deterministic execution and improving accuracy to reduce false positives and cut release rework.</li>
               </ul>
             </div>
           </article>
@@ -2673,11 +2679,11 @@
               <p class="tl-summary">Supporting Live TV rollout readiness and coordinating customer-impacting issue resolution.
               </p>
               <ul class="tl-list">
-                <li>Partnered with developers, SMS teams, and stakeholders to prioritize fixes by customer impact — triaged Live TV field issues and drove resolution, improving customer satisfaction.</li>
-                <li>Led VMX pre-certification and authorization flow testing ahead of launch — collaborated across Clear VOD, Encrypted VOD, and Ads workstreams to ensure a clean rollout.</li>
+                <li>Prioritized fixes by customer impact in partnership with developers, SMS teams, and stakeholders, triaging Live TV field issues and driving resolution to improve customer satisfaction.</li>
+                <li>Led VMX pre-certification and authorization flow testing ahead of launch, collaborating across Clear VOD, Encrypted VOD, and Ads workstreams to ensure a clean rollout.</li>
                 <li>Owned launch readiness testing (functional, regression, sanity, and performance) and tracked every defect to closure with the development teams.</li>
-                <li>Led root cause analysis of customer-facing failures using CAS logs, STB metrics, and server performance data, and sent findings to the owning teams.</li>
-                <li>Developed Python tooling to automate channel URL validation and XML configuration generation — removed manual steps from a recurring release task and reduced error risk.</li>
+                <li>Led root cause analysis of customer-facing failures using CAS logs, STB metrics, and server performance data, and reported findings to the owning teams.</li>
+                <li>Developed Python tooling to automate channel URL validation and XML configuration generation, removing manual steps from a recurring release task and reducing error risk.</li>
               </ul>
             </div>
           </article>
@@ -2701,7 +2707,7 @@
             <div>
               <h3>Scope Definition</h3>
               <p>Clarifying customer requirements and translating them into buildable scope, delivery plans and acceptance criteria.</p>
-              <div class="skill-tags"><span>Scope &amp; Requirements</span><span>Project Planning</span><span>Program Management</span></div>
+              <div class="skill-tags"><span>Scope &amp; Requirements Management</span><span>Project Planning &amp; Delivery</span><span>Technical Program Management</span></div>
             </div>
           </article>
 
@@ -2709,9 +2715,9 @@
             <div class="icon-tile" aria-hidden="true">🤝</div>
             <div>
               <h3>Cross-Functional Delivery</h3>
-              <p>Aligning engineering, product, customer and offshore R&amp;D teams on requirements, priorities and delivery actions.</p>
+              <p>Aligning engineering, product, customer and international R&amp;D teams on requirements, priorities and delivery actions.</p>
               <div class="skill-tags">
-                <span>Agile / Scrum</span><span>Stakeholder Management</span><span>Team Leadership</span><span>Offshore Coordination</span>
+                <span>Agile / Scrum</span><span>Stakeholder Management</span><span>Vendor &amp; Cross-functional Coordination</span>
               </div>
             </div>
           </article>
@@ -2721,7 +2727,7 @@
             <div>
               <h3>Rollout &amp; Acceptance</h3>
               <p>Planning multi-device rollouts, coordinating validation and tracking delivery through launch readiness and customer acceptance.</p>
-              <div class="skill-tags"><span>Release Management</span><span>Launch Readiness</span><span>UAT</span><span>SDLC</span></div>
+              <div class="skill-tags"><span>Release Management</span><span>UAT &amp; Launch Readiness</span><span>OTA / Firmware</span></div>
             </div>
           </article>
 
@@ -2738,9 +2744,9 @@
           <article class="card skill-card" data-spotlight>
             <div class="icon-tile" aria-hidden="true">🐞</div>
             <div>
-              <h3>Issue &amp; Release Management</h3>
+              <h3>Risk &amp; Issue Management</h3>
               <p>Prioritizing issues by customer impact, managing risk, coordinating escalations and assessing release readiness.</p>
-              <div class="skill-tags"><span>Jira</span><span>Buganizer</span><span>CLM</span><span>Risk &amp; Issue</span><span>Escalation</span></div>
+              <div class="skill-tags"><span>Jira</span><span>Buganizer</span><span>CLM</span><span>Escalation</span></div>
             </div>
           </article>
 
@@ -2749,7 +2755,7 @@
             <div>
               <h3>Technical Delivery Support</h3>
               <p>Applying hands-on engineering experience to clarify technical scope, investigate blockers and automate recurring work.</p>
-              <div class="skill-tags"><span>Python</span><span>Android (AOSP) Devices</span><span>Root Cause Analysis</span>
+              <div class="skill-tags"><span>Python</span><span>Android (AOSP)</span><span>Root Cause Analysis</span>
               </div>
             </div>
           </article>
@@ -2894,7 +2900,7 @@
             <span class="project-type">DVB &amp; Conditional Access</span>
             <h3>Live TV Release Readiness</h3>
             <p>Supported Live TV launch readiness through VMX pre-certification and authorization testing. Worked with developers and stakeholders to prioritize field issues by customer impact and track fixes to closure.</p>
-            <div class="tags"><span>Product</span><span>DVB</span><span>B2C</span></div>
+            <div class="tags"><span>Launch Readiness</span><span>DVB</span><span>B2C</span></div>
           </article>
           <article class="card project-card" data-spotlight>
             <div class="project-head">
@@ -2985,7 +2991,7 @@
         <div class="section-head" data-reveal>
           <p class="kicker">Contact</p>
           <h2 class="section-title">Ready for the <span class="grad-text">next meaningful challenge.</span></h2>
-          <p class="section-sub">Open to project management roles in technology delivery. Contact me by email, phone or LinkedIn to discuss opportunities.</p>
+          <p class="section-sub">Open to Technical Project Manager roles in technology delivery. Contact me by email, phone or LinkedIn to discuss opportunities.</p>
         </div>
 
         <div class="contact-layout">
@@ -2996,14 +3002,14 @@
             <div class="poster-rule" aria-hidden="true"></div>
 
             <p class="poster-name">RAHUL KUMBHAR</p>
-            <p class="poster-sub">Project Management · Delivery · Mumbai</p>
+            <p class="poster-sub">Technical Project Manager · Mumbai</p>
 
             <div class="poster-rule thin" aria-hidden="true"></div>
 
             <dl class="poster-terms">
               <div class="poster-row">
                 <dt>Terms</dt>
-                <dd>Full-time project management roles</dd>
+                <dd>Full-time Technical Project Manager roles</dd>
               </div>
               <div class="poster-row">
                 <dt>Base</dt>
@@ -3011,7 +3017,7 @@
               </div>
               <div class="poster-row">
                 <dt>Spec</dt>
-                <dd>Scope · Stakeholders · Project delivery</dd>
+                <dd>Scope · Stakeholders · Release readiness</dd>
               </div>
             </dl>
 
@@ -3065,7 +3071,7 @@
 
   <footer>
     <div class="foot-inner">
-      <span>© <span id="year">2026</span> Rahul Kumbhar · Project Management · Delivery</span>
+      <span>© <span id="year">2026</span> Rahul Kumbhar · Technical Project Manager</span>
       <a class="to-top" href="#top">
         Back to top
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
