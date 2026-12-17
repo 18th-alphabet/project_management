@@ -5,9 +5,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Rahul Kumbhar | Technical Project Manager with 6+ years delivering technology programs across consumer electronics, security platforms and broadcast media — device firmware, AI-driven applications, enterprise integrations and release readiness.">
+    content="Rahul Kumbhar | Technical project lead with 7+ years on set-top box, broadcast, AI-device and security programs at Jio, HCL Technologies and Skyworth. Led a dev and QA team of 7, delivered 25+ security integrations and has built five internal tools with AI.">
   <meta name="keywords"
-    content="Rahul Kumbhar, Technical Project Manager, Technical Program Management, Project Management, Stakeholder Management, Project Delivery, Release Management, Launch Readiness, Agile, Resume, Portfolio">
+    content="Rahul Kumbhar, Technical Project Manager, Technical Program Management, Technical Project Lead, Project Management, Stakeholder Management, Client Management, Team Leadership, Project Delivery, Release Management, Launch Readiness, Agile, Set-Top Box, CAS, Google SecOps, SOAR, AI Tools, Claude Code, Resume, Portfolio">
   <meta name="author" content="Rahul Kumbhar">
   <meta name="theme-color" content="#001B48">
   <meta name="color-scheme" content="light">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Rahul Kumbhar — Technical Project Manager">
   <meta property="og:description"
-    content="Rahul Kumbhar | Technical Project Manager with 6+ years delivering technology programs across consumer electronics, security platforms and broadcast media — device firmware, AI-driven applications, enterprise integrations and release readiness.">
+    content="Rahul Kumbhar | Technical project lead with 7+ years on set-top box, broadcast, AI-device and security programs at Jio, HCL Technologies and Skyworth. Led a dev and QA team of 7, delivered 25+ security integrations and has built five internal tools with AI.">
   <meta property="og:image" content="assets/rahul-portrait-v3.png">
 
   <!-- Favicon -->
@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400;1,700&family=Instrument+Serif:ital@1&display=swap"
     rel="stylesheet">
 
   <!-- Structured Data for SEO -->
@@ -38,6 +38,9 @@
     "@type": "Person",
     "name": "Rahul Kumbhar",
     "jobTitle": "Technical Project Manager",
+    "description": "Technical project lead with 7+ years on set-top box, broadcast, AI-device and security programs at Jio, HCL Technologies and Skyworth. Led a dev and QA team of 7, delivered 25+ security integrations and has built five internal tools with AI.",
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Mumbai" },
+    "knowsAbout": ["Technical program management", "Set-top boxes and Android TV", "Conditional access (CAS)", "OTA firmware", "Google SecOps and SOAR", "API integration", "AI-assisted tooling"],
     "url": "https://18th-alphabet.github.io/project_management/",
     "email": "rahulkumbhar143.rk@gmail.com",
     "telephone": "+91-9819802747",
@@ -87,10 +90,10 @@
       --r-lg: 24px;
       --r-xl: 32px;
 
-      --font-display: "Sora", "Inter", system-ui, sans-serif;
-      --font-body: "Inter", system-ui, -apple-system, sans-serif;
+      --font-display: Calibri, "Carlito", "Segoe UI", system-ui, -apple-system, sans-serif;
+      --font-body: Calibri, "Carlito", "Segoe UI", system-ui, -apple-system, sans-serif;
       --font-serif: "Instrument Serif", Georgia, serif;
-      --font-mono: "JetBrains Mono", ui-monospace, monospace;
+      --font-mono: Calibri, "Carlito", "Segoe UI", system-ui, -apple-system, sans-serif;
 
       --max: 1200px;
       --ease: cubic-bezier(.22, .61, .36, 1);
@@ -117,6 +120,8 @@
       color: var(--body);
       font-family: var(--font-body);
       font-size: 1rem;
+      /* Calibri has a small x-height; scale it so text reads at the size the layout was built for */
+      font-size-adjust: 0.5;
       line-height: 1.65;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
@@ -165,7 +170,7 @@
       font-family: var(--font-display);
       font-weight: 700;
       line-height: 1.18;
-      letter-spacing: -.02em;
+      letter-spacing: -.007em;
       text-wrap: balance;
     }
 
@@ -300,6 +305,7 @@
     .loader-label {
       color: rgba(151, 202, 219, .74);
       font-family: var(--font-mono);
+      font-size-adjust: 0.55; /* labels and tags were monospace; keep them the size they were */
       font-size: .7rem;
       letter-spacing: .28em;
       text-transform: uppercase;
@@ -383,12 +389,13 @@
       font-family: var(--font-display);
       font-size: .95rem;
       font-weight: 700;
-      letter-spacing: -.01em;
+      letter-spacing: -.003em;
     }
 
     .brand-role {
       color: var(--cyan-600);
       font-family: var(--font-mono);
+      font-size-adjust: 0.55; /* labels and tags were monospace; keep them the size they were */
       font-size: .62rem;
       letter-spacing: .16em;
       text-transform: uppercase;
@@ -478,7 +485,7 @@
       font-family: var(--font-display);
       font-size: .95rem;
       font-weight: 600;
-      letter-spacing: -.01em;
+      letter-spacing: -.003em;
       transition: transform .28s var(--ease), box-shadow .28s var(--ease), background .28s var(--ease), border-color .28s var(--ease), color .28s var(--ease);
     }
 
@@ -654,6 +661,7 @@
       background: rgba(255, 255, 255, .82);
       color: var(--cyan-600);
       font-family: var(--font-mono);
+      font-size-adjust: 0.55; /* labels and tags were monospace; keep them the size they were */
       font-size: .7rem;
       letter-spacing: .14em;
       text-transform: uppercase;
@@ -691,7 +699,7 @@
       font-size: clamp(3.3rem, 9.4vw, 7.2rem);
       font-weight: 800;
       line-height: .92;
-      letter-spacing: -.045em;
+      letter-spacing: -.015em;
       color: var(--ink);
     }
 
@@ -731,7 +739,7 @@
       font-family: var(--font-display);
       font-size: clamp(1.05rem, 2vw, 1.5rem);
       font-weight: 500;
-      letter-spacing: -.01em;
+      letter-spacing: -.003em;
     }
 
     .hero-role .rule {
@@ -837,7 +845,7 @@
       font-family: var(--font-display);
       font-size: clamp(1.7rem, 3vw, 2.3rem);
       font-weight: 800;
-      letter-spacing: -.03em;
+      letter-spacing: -.01em;
       line-height: 1.1;
     }
 
@@ -938,6 +946,7 @@
       background: rgba(255, 255, 255, .92);
       color: var(--navy-700);
       font-family: var(--font-mono);
+      font-size-adjust: 0.55; /* labels and tags were monospace; keep them the size they were */
       font-size: .68rem;
       letter-spacing: .12em;
       text-transform: uppercase;
@@ -954,6 +963,7 @@
       gap: 10px;
       color: var(--body-soft);
       font-family: var(--font-mono);
+      font-size-adjust: 0.55; /* labels and tags were monospace; keep them the size they were */
       font-size: .64rem;
       letter-spacing: .26em;
       transform: translateX(-50%);
@@ -1087,6 +1097,7 @@
       margin-bottom: 18px;
       color: var(--cyan-600);
       font-family: var(--font-mono);
+      font-size-adjust: 0.55; /* labels and tags were monospace; keep them the size they were */
       font-size: .72rem;
       font-weight: 500;
       letter-spacing: .22em;
@@ -1105,7 +1116,7 @@
       font-size: clamp(2rem, 4.2vw, 3.35rem);
       font-weight: 700;
       line-height: 1.06;
-      letter-spacing: -.035em;
+      letter-spacing: -.012em;
     }
 
     .section-sub {
@@ -1201,7 +1212,7 @@
       font-size: clamp(1.35rem, 2.3vw, 1.9rem);
       font-weight: 600;
       line-height: 1.32;
-      letter-spacing: -.025em;
+      letter-spacing: -.008em;
       color: var(--ink);
     }
 
@@ -1258,6 +1269,7 @@
       flex: 0 0 auto;
       color: var(--cyan-600);
       font-family: var(--font-mono);
+      font-size-adjust: 0.55; /* labels and tags were monospace; keep them the size they were */
       font-size: .68rem;
       letter-spacing: .14em;
       text-transform: uppercase;
@@ -1351,6 +1363,7 @@
       background: rgba(1, 138, 190, .07);
       color: var(--cyan-600);
       font-family: var(--font-mono);
+      font-size-adjust: 0.55; /* labels and tags were monospace; keep them the size they were */
       font-size: .7rem;
       letter-spacing: .06em;
     }
@@ -1364,6 +1377,7 @@
       background: rgba(53, 214, 164, .12);
       color: #0E7A5B;
       font-family: var(--font-mono);
+      font-size-adjust: 0.55; /* labels and tags were monospace; keep them the size they were */
       font-size: .68rem;
       letter-spacing: .1em;
       text-transform: uppercase;
@@ -1380,7 +1394,7 @@
     .tl-role {
       font-size: clamp(1.15rem, 1.9vw, 1.45rem);
       font-weight: 700;
-      letter-spacing: -.025em;
+      letter-spacing: -.008em;
     }
 
     .tl-org {
@@ -1473,6 +1487,11 @@
       gap: 20px;
     }
 
+    /* four cards: two by two on desktop instead of three plus one */
+    .grid-pairs {
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+    }
+
     .skill-card {
       display: flex;
       align-items: flex-start;
@@ -1506,6 +1525,7 @@
       background: var(--paper);
       color: var(--navy-700);
       font-family: var(--font-mono);
+      font-size-adjust: 0.55; /* labels and tags were monospace; keep them the size they were */
       font-size: .68rem;
     }
 
@@ -1564,6 +1584,7 @@
       background: var(--paper);
       color: var(--body-soft);
       font-family: var(--font-mono);
+      font-size-adjust: 0.55; /* labels and tags were monospace; keep them the size they were */
       font-size: .7rem;
     }
 
@@ -1599,7 +1620,7 @@
       font-size: 2.6rem;
       font-weight: 800;
       line-height: 1;
-      letter-spacing: -.05em;
+      letter-spacing: -.017em;
       color: transparent;
       -webkit-text-stroke: 1.4px rgba(1, 138, 190, .34);
       transition: -webkit-text-stroke-color .4s var(--ease);
@@ -1614,6 +1635,7 @@
       margin-bottom: 10px;
       color: var(--cyan-600);
       font-family: var(--font-mono);
+      font-size-adjust: 0.55; /* labels and tags were monospace; keep them the size they were */
       font-size: .68rem;
       letter-spacing: .14em;
       text-transform: uppercase;
@@ -1667,6 +1689,7 @@
       background: var(--white);
       color: var(--navy-700);
       font-family: var(--font-mono);
+      font-size-adjust: 0.55; /* labels and tags were monospace; keep them the size they were */
       font-size: .76rem;
       transition: transform .25s var(--ease), border-color .25s var(--ease), color .25s var(--ease), background .25s var(--ease);
     }
@@ -1755,7 +1778,7 @@
       font-size: clamp(1.25rem, 2.5vw, 2.05rem);
       font-weight: 600;
       line-height: 1.36;
-      letter-spacing: -.028em;
+      letter-spacing: -.009em;
     }
 
     .slide figcaption {
@@ -1901,6 +1924,7 @@
       margin-top: 10px;
       color: var(--cyan-600);
       font-family: var(--font-mono);
+      font-size-adjust: 0.55; /* labels and tags were monospace; keep them the size they were */
       font-size: .68rem;
       letter-spacing: .34em;
       text-align: center;
@@ -1925,7 +1949,7 @@
       font-family: var(--font-display);
       font-size: clamp(1.5rem, 3.2vw, 2.15rem);
       font-weight: 800;
-      letter-spacing: -.02em;
+      letter-spacing: -.007em;
       text-align: center;
     }
 
@@ -1933,6 +1957,7 @@
       margin-top: 8px;
       color: var(--body-soft);
       font-family: var(--font-mono);
+      font-size-adjust: 0.55; /* labels and tags were monospace; keep them the size they were */
       font-size: .7rem;
       letter-spacing: .16em;
       text-align: center;
@@ -1955,6 +1980,7 @@
     .poster-row dt {
       color: var(--cyan-600);
       font-family: var(--font-mono);
+      font-size-adjust: 0.55; /* labels and tags were monospace; keep them the size they were */
       font-size: .66rem;
       letter-spacing: .18em;
       text-transform: uppercase;
@@ -1966,7 +1992,7 @@
       font-family: var(--font-display);
       font-size: 1rem;
       font-weight: 600;
-      letter-spacing: -.01em;
+      letter-spacing: -.003em;
     }
 
     .poster-foot {
@@ -1980,6 +2006,7 @@
     .poster-foot a {
       color: var(--navy-700);
       font-family: var(--font-mono);
+      font-size-adjust: 0.55; /* labels and tags were monospace; keep them the size they were */
       font-size: .8rem;
       word-break: break-all;
       border-bottom: 1px solid rgba(1, 138, 190, .35);
@@ -2061,6 +2088,7 @@
       margin-top: 6px;
       color: var(--navy-700);
       font-family: var(--font-mono);
+      font-size-adjust: 0.55; /* labels and tags were monospace; keep them the size they were */
       font-size: .86rem;
       word-break: break-word;
       transition: color .25s var(--ease), gap .25s var(--ease);
@@ -2242,7 +2270,7 @@
       }
 
       .hero-title {
-        letter-spacing: -.035em;
+        letter-spacing: -.012em;
       }
 
       /* Shorter dash so "I work on" + the longest rotator phrase share one line from 375px up. */
@@ -2473,16 +2501,17 @@
                 <li>Project Delivery</li>
                 <li>Stakeholder Alignment</li>
                 <li>Launch Readiness</li>
+                <li>AI Tooling</li>
               </ul>
             </div>
           </div>
 
           <p class="hero-copy">
-            Technical Project Manager with 6+ years of experience delivering technology programs across consumer electronics, security platforms, and broadcast media — spanning device firmware, AI-driven applications, enterprise integrations, and release readiness.
+            Technical project lead with 7+ years on <span style="white-space:nowrap">set-top</span> box, broadcast, <span style="white-space:nowrap">AI-device</span> and security programs at Jio, HCL Technologies and Skyworth.
           </p>
 
           <p class="hero-copy">
-            I coordinate cross-functional teams across <strong>engineering, product, customer, and international R&amp;D stakeholders</strong>, translating customer requirements into buildable scope and driving delivery through to acceptance.
+            I work between clients and R&amp;D, turning requirements into scope that <strong>engineering teams</strong> can build and staying with each feature until it launches. At HCL I led a dev and QA team of 7, and since joining Skyworth I have built five internal tools with AI.
           </p>
 
           <div class="hero-actions">
@@ -2500,7 +2529,7 @@
 
           <div class="hero-stats" aria-label="Career snapshot">
             <div>
-              <span class="stat-num" data-count="6" data-suffix="+">6+</span>
+              <span class="stat-num" data-count="7" data-suffix="+">7+</span>
               <span class="stat-label">Years of experience</span>
             </div>
             <div>
@@ -2513,7 +2542,7 @@
             </div>
             <div>
               <span class="stat-num" data-count="5" data-suffix="">5</span>
-              <span class="stat-label">Career achievements</span>
+              <span class="stat-label">Internal tools built with AI</span>
             </div>
           </div>
         </div>
@@ -2541,21 +2570,27 @@
           <span>Scope Definition</span><b></b>
           <span>Project Delivery</span><b></b>
           <span>Stakeholder Alignment</span><b></b>
+          <span>Team Leadership</span><b></b>
           <span>Agile &amp; Scrum</span><b></b>
           <span>API Integrations</span><b></b>
           <span>Release Readiness</span><b></b>
           <span>OTA &amp; Firmware</span><b></b>
+          <span>CAS &amp; Content Security</span><b></b>
           <span>AOSP &amp; Devices</span><b></b>
+          <span>AI Tooling</span><b></b>
         </div>
         <div class="marquee-group">
           <span>Scope Definition</span><b></b>
           <span>Project Delivery</span><b></b>
           <span>Stakeholder Alignment</span><b></b>
+          <span>Team Leadership</span><b></b>
           <span>Agile &amp; Scrum</span><b></b>
           <span>API Integrations</span><b></b>
           <span>Release Readiness</span><b></b>
           <span>OTA &amp; Firmware</span><b></b>
+          <span>CAS &amp; Content Security</span><b></b>
           <span>AOSP &amp; Devices</span><b></b>
+          <span>AI Tooling</span><b></b>
         </div>
       </div>
     </div>
@@ -2571,7 +2606,7 @@
             <div class="quick-facts">
               <div class="fact">
                 <span class="fact-key">Role</span>
-                <span class="fact-val">Application Engineer (FAE) — Technical Project Coordination, Skyworth Digital</span>
+                <span class="fact-val">Application Engineer (FAE) · Shenzhen Skyworth Digital</span>
               </div>
               <div class="fact">
                 <span class="fact-key">Based in</span>
@@ -2579,20 +2614,21 @@
               </div>
               <div class="fact">
                 <span class="fact-key">Focus</span>
-                <span class="fact-val">Project Scope · Delivery Coordination</span>
+                <span class="fact-val">Client Requirements · Delivery · AI Tooling</span>
               </div>
             </div>
           </div>
 
           <div class="card profile-card" data-reveal="right" data-spotlight>
             <p>
-              I ship internal tooling that removes manual effort, manage multi-device rollout programs end to end, and build validation frameworks that make releases repeatable. I have led and launched 25+ API and security tool integrations, automated incident-response workflows through SOAR playbooks, and improved customer satisfaction by triaging Live TV field issues against customer impact. I am comfortable operating in Agile environments where priorities shift and coordination across time zones and vendors is the deciding factor.
+              I sit between clients and engineering. At Skyworth I take client requirements to the R&amp;D teams, run the demos when we pitch a product for mass production, and follow device issues until they are fixed. Before that I led a dev and QA team of 7 at HCL, where we cut a regression run of about 4 hours by 30% and delivered 25+ API and security integrations. I started in Jio's R&amp;D team, working on set-top box features and CAS security. I use AI every day, and I have built five internal tools with Claude Code, including ones that replace manual label checks and reading logs by hand.
             </p>
             <div class="chips" aria-label="Profile highlights">
-              <span>Scope Definition</span>
               <span>Technical Program Management</span>
-              <span>Cross-Functional Delivery</span>
+              <span>Client &amp; R&amp;D Coordination</span>
+              <span>Team Leadership</span>
               <span>25+ Integrations</span>
+              <span>AI Tooling</span>
             </div>
           </div>
         </div>
@@ -2615,18 +2651,18 @@
                 <span class="tl-date">May 2026 — Present</span>
                 <span class="tl-now">Current</span>
               </div>
-              <h3 class="tl-role">Application Engineer (FAE) — Technical Project Coordination</h3>
+              <h3 class="tl-role">Application Engineer (FAE)</h3>
               <p class="tl-org">Shenzhen Skyworth Digital Ltd <span class="sep" aria-hidden="true"></span> <span
                   class="place">Mumbai, Maharashtra</span></p>
-              <p class="tl-summary">Coordinating customer requirements, internal tooling and device rollouts across international teams.</p>
+              <p class="tl-summary">Technical project coordination and client support for STB, <span style="white-space:nowrap">AI-device</span> and smart-hub programs.</p>
               <ul class="tl-list">
-                <li>Delivered internal tooling that removed manual QA effort by scoping and shipping a 3GPP log decoder for crash analysis and the Skyworth Label Generator/Validator (v1.2.0 with multilingual support), converting recurring manual checks into automated workflows.</li>
-                <li>Aligned customer requirements with technical solutions across Jio AI Glasses, DingTalk A1, and FITURE Fitness &amp; Dance by translating customer asks into scope for R&amp;D and the China team, tracking evolving requirements, and presenting demonstrations to senior Jio stakeholders.</li>
-                <li>Planned and executed a firmware upgrade of 20 AV5 sample devices to Jio SW v25.1.9, securing customer and test team approval for the OTA process and firmware image, scheduling the rollout, and confirming Audio ID on every unit.</li>
-                <li>Coordinated cross-functional delivery for the AI Smart Hub and STB programs, aligning the customer, China R&amp;D, and internal teams on requirements, build packages, and demo readiness from onboarding through device handover.</li>
-                <li>Managed issue escalation and resolution across teams, driving the AI Smart Hub startup failure to resolution, tracing the Dolby library overwrite on Jio SW v25.1.9 with the testing team, and escalating confirmed findings to the customer through the SDT team.</li>
-                <li>Planned and executed stakeholder demos for the FITURE application, running readiness validation on two STBs, coordinating setup with the Jio team, and converting demo feedback into tracked follow-up actions.</li>
-                <li>Tracked hardware validation and reporting across AI Glasses and new device lines, coordinating EIS, audio/Bluetooth, and HDMI CEC validation, and delivered a Projector Hardware Technologies &amp; Performance Impact Analysis to leadership.</li>
+                <li>Main technical contact for clients on Jio AI Glasses, AI Smart Hub, STB, DingTalk A1 and FITURE Fitness &amp; Dance. Turn their requirements into software and hardware scope for the R&amp;D teams, then follow each change through to device handover.</li>
+                <li>Pitch new products for mass production with the business and commercial teams. Run the demos for clients and senior Jio stakeholders and follow up on what they ask for.</li>
+                <li>Built five internal tools with Claude Code and still own them: 3GPP Decoder and Log Prism (LTE/5G and Android logs to root-cause reports), Label Generator &amp; Validator (replaces manual label checks), Project Management Console and the Skyworth software website.</li>
+                <li>Use AI daily to save time on requirement docs, log triage, client reports and training material.</li>
+                <li>Ran an OTA firmware rollout on 20 client devices, from client and test sign-off to per-unit checks.</li>
+                <li>Followed device issues across R&amp;D, testing and the client until they were fixed, including a smart-hub startup failure and a firmware regression escalated through the SDT team.</li>
+                <li>Coordinated hardware validation for AI Glasses and new device lines (EIS, audio/Bluetooth, HDMI CEC), and wrote a report for leadership on projector hardware and its performance impact.</li>
               </ul>
             </div>
           </article>
@@ -2639,12 +2675,12 @@
               <h3 class="tl-role">Technical Lead</h3>
               <p class="tl-org">HCL Technologies Ltd <span class="sep" aria-hidden="true"></span> <span
                   class="place">Bangalore, Karnataka</span></p>
-              <p class="tl-summary">Coordinating production issue resolution, hotfix delivery and release readiness.</p>
+              <p class="tl-summary">Team lead on Google SecOps releases and production hotfixes.</p>
               <ul class="tl-list">
-                <li>Coordinated cross-functional resolution of live production issues, aligning engineering, product, and business stakeholders to troubleshoot defects, optimize workflows, and drive hotfix releases to closure within agreed SLAs.</li>
-                <li>Guided feature design and integration decisions with engineering by reviewing scalable design, API integration patterns, and automation practices, improving first-pass success rates and reducing rework.</li>
-                <li>Established release readiness through CI/CD-based validation by designing and executing validation coverage, eliminating redundant sanity checks, and prioritizing high-impact platform workflows to give stakeholders a clear go/no-go signal.</li>
-                <li>Shortened release cycles through risk-based validation by prioritizing test coverage by risk and implementing scenario selection and targeted automation, reducing validation time while holding quality standards.</li>
+                <li>Led a team of 7 developers and QA engineers, with P0 and P1 issues first. Checked their QA reports for missed security, implementation and fix scenarios before sign-off.</li>
+                <li>Cut the ~4-hour regression run by 30% with risk-based test selection and targeted automation.</li>
+                <li>Got the team using AI in projects and daily work: coding assistants for integration code, parsers and SOAR playbooks, and AI-drafted test scenarios that QA then checked. In Google SecOps we used Gemini for alert triage and investigation.</li>
+                <li>Took new features and integrations to launch, with each go/no-go call based on CI/CD results, and worked with engineering, product and business to ship production hotfixes within SLA.</li>
               </ul>
             </div>
           </article>
@@ -2657,13 +2693,13 @@
               <h3 class="tl-role">Lead Engineer</h3>
               <p class="tl-org">HCL Technologies Ltd <span class="sep" aria-hidden="true"></span> <span
                   class="place">Bangalore, Karnataka</span></p>
-              <p class="tl-summary">Delivering client integration requirements through development, validation and acceptance.</p>
+              <p class="tl-summary">Built security integrations and SOAR playbooks on Google SecOps.</p>
               <ul class="tl-list">
-                <li>Delivered 25+ API and security tool integrations on an Agile cadence against client requirements, including the Microsoft API v1-to-v2 migration via GraphMail API, and tracked delivery through to client acceptance.</li>
-                <li>Developed and deployed the WIZ partner integration and a Google SecOps Marketplace sample integration, shipping a reusable reference implementation that shortened partner onboarding.</li>
-                <li>Designed and implemented SOAR playbooks automating the full incident-response workflow (alert ingestion, investigation, enrichment, containment, and remediation), reducing manual analyst effort across the response cycle.</li>
-                <li>Translated client-specific security requirements into custom Python parsers and data models, working directly with stakeholders to clarify requirements and developing and validating each deliverable to spec.</li>
-                <li>Built validation frameworks that made playbook releases repeatable, establishing deterministic execution and improving accuracy to reduce false positives and cut release rework.</li>
+                <li>Delivered 25+ API and security-tool integrations in Agile sprints, including the Microsoft API v1-to-v2 migration to Graph Mail, and saw each one through to client acceptance.</li>
+                <li>Built the WIZ partner integration and a Google SecOps Marketplace sample integration that partners reused as a reference, which shortened onboarding.</li>
+                <li>Designed SOAR playbooks that run incident response from alert ingestion and enrichment through containment and remediation, so analysts do less by hand.</li>
+                <li>Wrote custom Python parsers and data models for client-specific security requirements.</li>
+                <li>Built validation frameworks that made playbook releases repeatable and cut false positives.</li>
               </ul>
             </div>
           </article>
@@ -2673,17 +2709,19 @@
               <div class="tl-top">
                 <span class="tl-date">Sep 2019 — Feb 2022</span>
               </div>
-              <h3 class="tl-role">Assistant Manager</h3>
+              <h3 class="tl-role">Assistant Manager (R&amp;D)</h3>
               <p class="tl-org">Jio Platforms Ltd <span class="sep" aria-hidden="true"></span> <span
                   class="place">Mumbai, Maharashtra</span></p>
-              <p class="tl-summary">Supporting Live TV rollout readiness and coordinating customer-impacting issue resolution.
-              </p>
+              <p class="tl-summary">Worked in the R&amp;D team on Jio set-top box features, CAS security and Live TV launches.</p>
               <ul class="tl-list">
-                <li>Prioritized fixes by customer impact in partnership with developers, SMS teams, and stakeholders, triaging Live TV field issues and driving resolution to improve customer satisfaction.</li>
-                <li>Led VMX pre-certification and authorization flow testing ahead of launch, collaborating across Clear VOD, Encrypted VOD, and Ads workstreams to ensure a clean rollout.</li>
-                <li>Owned launch readiness testing (functional, regression, sanity, and performance) and tracked every defect to closure with the development teams.</li>
-                <li>Led root cause analysis of customer-facing failures using CAS logs, STB metrics, and server performance data, and reported findings to the owning teams.</li>
-                <li>Developed Python tooling to automate channel URL validation and XML configuration generation, removing manual steps from a recurring release task and reducing error risk.</li>
+                <li>Helped decide which features went into Jio set-top boxes, and took part in planning, migration and development of device security and new monetization features.</li>
+                <li>Delivered an enterprise STB deployment of 2,000+ units for Live TV over DVB-IP, including installation and validation.</li>
+                <li>Led VMX (CAS) pre-certification and authorization-flow testing before launch across the Clear VOD, Encrypted VOD and Ads workstreams.</li>
+                <li>On my own initiative, added regression testing and security analysis of delivered content.</li>
+                <li>Trained the operations team to monitor and handle field issues first, so R&amp;D only stepped in for the ones they couldn't resolve.</li>
+                <li>Worked with developers and SMS teams to fix Live TV field issues in order of customer impact, and led the root cause analysis from CAS logs, STB metrics and server data.</li>
+                <li>Owned launch-readiness testing (functional, regression, sanity, performance) and tracked every defect with development until it was closed.</li>
+                <li>Wrote Python tools that check channel URLs and generate the XML configuration, so a recurring release task no longer needed manual steps.</li>
               </ul>
             </div>
           </article>
@@ -2714,10 +2752,10 @@
           <article class="card skill-card" data-spotlight>
             <div class="icon-tile" aria-hidden="true">🤝</div>
             <div>
-              <h3>Cross-Functional Delivery</h3>
-              <p>Aligning engineering, product, customer and international R&amp;D teams on requirements, priorities and delivery actions.</p>
+              <h3>Team Leadership</h3>
+              <p>Leading dev and QA teams, and keeping engineering, product, clients and R&amp;D agreed on priorities.</p>
               <div class="skill-tags">
-                <span>Agile / Scrum</span><span>Stakeholder Management</span><span>Vendor &amp; Cross-functional Coordination</span>
+                <span>Team Leadership</span><span>Agile / Scrum</span><span>Stakeholder &amp; Client Management</span>
               </div>
             </div>
           </article>
@@ -2734,9 +2772,9 @@
           <article class="card skill-card" data-spotlight>
             <div class="icon-tile" aria-hidden="true">🔌</div>
             <div>
-              <h3>Integration Delivery</h3>
-              <p>Delivering 25+ API and security tool integrations against client requirements through development, validation and acceptance.</p>
-              <div class="skill-tags"><span>API Integration</span><span>GraphMail API</span><span>SOAR Playbooks</span>
+              <h3>Integration &amp; Security Delivery</h3>
+              <p>25+ API and security-tool integrations, SOAR playbooks and CAS (VMX) certification, each taken through to client acceptance or launch.</p>
+              <div class="skill-tags"><span>API Integration</span><span>SOAR &amp; Google SecOps</span><span>CAS (VMX)</span>
               </div>
             </div>
           </article>
@@ -2746,16 +2784,16 @@
             <div>
               <h3>Risk &amp; Issue Management</h3>
               <p>Prioritizing issues by customer impact, managing risk, coordinating escalations and assessing release readiness.</p>
-              <div class="skill-tags"><span>Jira</span><span>Buganizer</span><span>CLM</span><span>Escalation</span></div>
+              <div class="skill-tags"><span>Jira</span><span>Buganizer</span><span>CLM</span><span>Escalation</span><span>Root Cause Analysis</span></div>
             </div>
           </article>
 
           <article class="card skill-card" data-spotlight>
-            <div class="icon-tile" aria-hidden="true">⚙️</div>
+            <div class="icon-tile" aria-hidden="true">🤖</div>
             <div>
-              <h3>Technical Delivery Support</h3>
-              <p>Applying hands-on engineering experience to clarify technical scope, investigate blockers and automate recurring work.</p>
-              <div class="skill-tags"><span>Python</span><span>Android (AOSP)</span><span>Root Cause Analysis</span>
+              <h3>AI &amp; Internal Tooling</h3>
+              <p>Building internal tools with Claude Code and using AI every day for requirement docs, log triage and client reports. Hands-on Python and Android (AOSP) background for technical scoping.</p>
+              <div class="skill-tags"><span>Claude Code</span><span>Gemini in SecOps</span><span>Python</span><span>Android (AOSP)</span><span>LTE/5G Logs</span>
               </div>
             </div>
           </article>
@@ -2773,7 +2811,7 @@
           <h2 class="section-title">Recognition for delivery and <span class="grad-text">team contributions.</span></h2>
         </div>
 
-        <div class="grid-3" data-stagger>
+        <div class="grid-3 grid-pairs" data-stagger>
           <article class="card award-card" data-spotlight>
             <div class="icon-tile" aria-hidden="true">🏆</div>
             <div>
@@ -2810,14 +2848,6 @@
             </div>
           </article>
 
-          <article class="card award-card" data-spotlight>
-            <div class="icon-tile" aria-hidden="true">📡</div>
-            <div>
-              <h3>Enterprise STB Deployment — 2,000+ Units</h3>
-              <p>Installation and validation of enterprise Set-Top Boxes for Live TV DVB-IP, deploying over 2,000 STBs
-                in production environments.</p>
-            </div>
-          </article>
         </div>
       </div>
     </section>
@@ -2884,38 +2914,48 @@
           </article>
           <article class="card project-card" data-spotlight>
             <div class="project-head">
-              <div class="icon-tile" aria-hidden="true">💡</div>
+              <div class="icon-tile" aria-hidden="true">🤖</div>
               <span class="project-no" aria-hidden="true">02</span>
+            </div>
+            <span class="project-type">AI-Built Internal Tools</span>
+            <h3>Five Internal Tools Built with Claude Code</h3>
+            <p>Tools I built at Skyworth and still own. The 3GPP Decoder turns LTE/5G modem logs into readable messages and root-cause notes, and Log Prism turns Android logcat into a searchable troubleshooting report. The Label Generator &amp; Validator replaces manual label checks. The other two are the Project Management Console and the Skyworth software website.</p>
+            <div class="tags"><span>Claude Code</span><span>Internal Tools</span><span>Root Cause Analysis</span></div>
+          </article>
+          <article class="card project-card" data-spotlight>
+            <div class="project-head">
+              <div class="icon-tile" aria-hidden="true">💡</div>
+              <span class="project-no" aria-hidden="true">03</span>
             </div>
             <span class="project-type">Devices &amp; Applications</span>
             <h3>Consumer Device Delivery</h3>
-            <p>Translated customer requirements into scope across Jio AI Glasses, DingTalk A1, FITURE Fitness &amp; Dance, AI Smart Hub and STB programs, ran stakeholder demonstrations, and converted feedback into tracked follow-up actions through device handover.</p>
-            <div class="tags"><span>Launch</span><span>Alignment</span><span>Acceptance</span></div>
+            <p>Turned client requirements into software and hardware scope across Jio AI Glasses, DingTalk A1, FITURE Fitness &amp; Dance, AI Smart Hub and STB programs. Ran the demos for clients and senior Jio stakeholders and followed each change through to device handover.</p>
+            <div class="tags"><span>Client Scope</span><span>Demos</span><span>Handover</span></div>
           </article>
           <article class="card project-card" data-spotlight>
             <div class="project-head">
               <div class="icon-tile" aria-hidden="true">📺</div>
-              <span class="project-no" aria-hidden="true">03</span>
+              <span class="project-no" aria-hidden="true">04</span>
             </div>
             <span class="project-type">DVB &amp; Conditional Access</span>
             <h3>Live TV Release Readiness</h3>
-            <p>Supported Live TV launch readiness through VMX pre-certification and authorization testing. Worked with developers and stakeholders to prioritize field issues by customer impact and track fixes to closure.</p>
+            <p>Led VMX (CAS) pre-certification and authorization-flow testing before the Live TV launch. Worked with developers and SMS teams to fix field issues in order of customer impact, and tracked each fix until it closed.</p>
             <div class="tags"><span>Launch Readiness</span><span>DVB</span><span>B2C</span></div>
           </article>
           <article class="card project-card" data-spotlight>
             <div class="project-head">
               <div class="icon-tile" aria-hidden="true">🚀</div>
-              <span class="project-no" aria-hidden="true">04</span>
+              <span class="project-no" aria-hidden="true">05</span>
             </div>
             <span class="project-type">Google Security Operations</span>
             <h3>Release Coordination &amp; Validation</h3>
-            <p>Aligned engineering, product and business teams on production issues and hotfix delivery. Used risk-based validation and targeted automation to shorten release cycles while maintaining quality standards.</p>
+            <p>Worked with engineering, product and business to ship production hotfixes within SLA. Cut the ~4-hour regression run by 30% with risk-based test selection and targeted automation.</p>
             <div class="tags"><span>Collaboration</span><span>Process</span><span>Security Ops</span></div>
           </article>
           <article class="card project-card" data-spotlight>
             <div class="project-head">
               <div class="icon-tile" aria-hidden="true">📶</div>
-              <span class="project-no" aria-hidden="true">05</span>
+              <span class="project-no" aria-hidden="true">06</span>
             </div>
             <span class="project-type">Connectivity</span>
             <h3>Bluetooth &amp; BLE Across Pixel Devices</h3>
